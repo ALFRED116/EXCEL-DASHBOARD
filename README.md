@@ -1,2 +1,2 @@
 # EXCEL-DASHBOARD
-Dash on Customer details and Purchases
+Dashboard visuals on Customer details and Purchases
